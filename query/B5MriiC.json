@@ -1,0 +1,47 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "ernaLis",
+      "queryStrId": "B5MriiC"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:CzJp6m6}",
+      "description": null,
+      "direct": false,
+      "directPush": true,
+      "entityName": "Q1",
+      "identifier": "ernaLis",
+      "inUse": true,
+      "jsonConfig": {
+        "c9QLFilter": "select *",
+        "datasourceId": "${ref:datasource:CzJp6m6}",
+        "direct": false,
+        "discovery": {
+          "limit": 10,
+          "tableName": "sendingActivity"
+        },
+        "entityName": "Q1",
+        "overrideVals": {
+          "replaceAll": true
+        },
+        "queryStr": "db['sendingActivity'].find().limit(10)",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "B5MriiC",
+      "triggerDatasetId": 0
+    }
+  ]
+}
