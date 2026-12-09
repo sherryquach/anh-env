@@ -1,0 +1,186 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[\"556a882c97a0b51431b7969f\",163848,\"Transactional\",\"Facebook\",\"Thu Jan 01 08:00:00 UTC 2015\",\"Thu Dec 25 08:00:00 UTC 2014\",38449,410,10447,157082,10282,2012,\"Account\"]"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "datagrid2"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.bounced.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.campaign_name.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.clicks.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.conversions.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.customer.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.date.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.delivered.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.id .widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.message_type.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.opened.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.sent.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.spam.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.column.week.widthPerc",
+      "value": "0.07692307692307693"
+    },
+    {
+      "chartUrl": "Gu2dErL",
+      "dashboardIdentifier": null,
+      "property": "grid.columnWidths",
+      "value": "[]"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "Copy of Q1",
+      "datasetId": "${ref:dataset:ernaLis}",
+      "description": null,
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "bounced",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "campaign_name",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "clicks",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "conversions",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "customer",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "date",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          },
+          {
+            "fieldName": "delivered",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "id",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "message_type",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "opened",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "sent",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "spam",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "week",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 21,
+      "url": "Gu2dErL",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}
