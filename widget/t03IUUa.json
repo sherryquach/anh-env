@@ -7,6 +7,16 @@
       "value": "datagrid2"
     }
   ],
+  "chartQueries": [
+    {
+      "chartUrl": "t03IUUa",
+      "queryStr": [
+        "select 'customer',",
+        "  SUM('opened') as 'total_opened",
+        "group by 'customer';"
+      ]
+    }
+  ],
   "charts": [
     {
       "access": 0,
@@ -19,74 +29,19 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "bounced",
-            "fieldType": "java.lang.Integer",
-            "ntz": false
-          },
-          {
-            "fieldName": "campaign_name",
-            "fieldType": "java.lang.String",
-            "ntz": false
-          },
-          {
-            "fieldName": "clicks",
-            "fieldType": "java.lang.Integer",
-            "ntz": false
-          },
-          {
-            "fieldName": "conversions",
-            "fieldType": "java.lang.Integer",
+            "fieldName": "'total_opened group by 'customer';",
+            "fieldType": "java.lang.Double",
             "ntz": false
           },
           {
             "fieldName": "customer",
             "fieldType": "java.lang.String",
             "ntz": false
-          },
-          {
-            "fieldName": "date",
-            "fieldType": "java.util.Date",
-            "ntz": false
-          },
-          {
-            "fieldName": "delivered",
-            "fieldType": "java.lang.Integer",
-            "ntz": false
-          },
-          {
-            "fieldName": "id",
-            "fieldType": "java.lang.String",
-            "ntz": false
-          },
-          {
-            "fieldName": "message_type",
-            "fieldType": "java.lang.String",
-            "ntz": false
-          },
-          {
-            "fieldName": "opened",
-            "fieldType": "java.lang.Integer",
-            "ntz": false
-          },
-          {
-            "fieldName": "sent",
-            "fieldType": "java.lang.Integer",
-            "ntz": false
-          },
-          {
-            "fieldName": "spam",
-            "fieldType": "java.lang.Integer",
-            "ntz": false
-          },
-          {
-            "fieldName": "week",
-            "fieldType": "java.util.Date",
-            "ntz": false
           }
         ]
       },
       "liveRefresh": -1,
-      "query": 0,
+      "query": 1,
       "type": 21,
       "url": "t03IUUa",
       "urlShareWhitelistDomain": null
