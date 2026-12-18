@@ -12,7 +12,7 @@
       "chartUrl": "t03IUUa",
       "queryStr": [
         "select 'customer',",
-        "  SUM('opened') as 'total_opened",
+        "  SUM('opened') as 'total_opened'",
         "group by 'customer';"
       ]
     }
@@ -29,13 +29,13 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "'total_opened group by 'customer';",
-            "fieldType": "java.lang.Double",
+            "fieldName": "customer",
+            "fieldType": "java.lang.String",
             "ntz": false
           },
           {
-            "fieldName": "customer",
-            "fieldType": "java.lang.String",
+            "fieldName": "total_opened",
+            "fieldType": "java.lang.Double",
             "ntz": false
           }
         ]
