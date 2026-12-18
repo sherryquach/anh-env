@@ -1,7 +1,7 @@
 {
   "dashboardCharts": [
     {
-      "chartUrl": "${ref:widget:Gu2dErL}",
+      "chartUrl": "${ref:widget:t03IUUa}",
       "col": 1,
       "dashboardIdentifier": "isOYpZ5",
       "grain": 1,
@@ -12,23 +12,7 @@
       "screenposX": 0,
       "screenposY": 0,
       "sizeX": 24,
-      "sizeY": 16,
-      "sizeYOriginal": 0,
-      "width": 0
-    },
-    {
-      "chartUrl": "${ref:widget:ernaLis}",
-      "col": 1,
-      "dashboardIdentifier": "isOYpZ5",
-      "grain": 1,
-      "height": 0,
-      "origScreenHeight": 0,
-      "origScreenWidth": 0,
-      "row": 1,
-      "screenposX": 0,
-      "screenposY": 0,
-      "sizeX": 24,
-      "sizeY": 16,
+      "sizeY": 12,
       "sizeYOriginal": 0,
       "width": 0
     }

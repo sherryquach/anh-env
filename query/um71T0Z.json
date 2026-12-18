@@ -1,0 +1,46 @@
+{
+  "dataConfigs": [
+    {
+      "datasetIdentifier": "${ref:dataset:t03IUUa}",
+      "queryIdentifier": "t03IUUa",
+      "queryStrId": "um71T0Z"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:WW6InnH}",
+      "description": null,
+      "direct": false,
+      "directPush": true,
+      "entityName": "q1.csv",
+      "identifier": "t03IUUa",
+      "inUse": true,
+      "jsonConfig": {
+        "c9ExportDataset": "${ref:dataset:t03IUUa}",
+        "c9ExportEntityName": "q1.csv",
+        "c9ExportIdentifier": "t03IUUa",
+        "datasourceId": "${ref:datasource:WW6InnH}",
+        "direct": false,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "${ref:dataset:t03IUUa}"
+        },
+        "entityName": "q1.csv",
+        "identifier": "t03IUUa",
+        "overrideVals": {
+          "replaceAll": true
+        },
+        "queryStr": "select *",
+        "triggered": false
+      },
+      "op": 1,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "um71T0Z",
+      "triggerDatasetId": 0
+    }
+  ]
+}
