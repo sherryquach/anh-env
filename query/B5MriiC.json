@@ -36,7 +36,7 @@
         "triggered": false,
         "visual": true
       },
-      "op": 4,
+      "op": 1,
       "scheduled": 0,
       "storeConfig": null,
       "storeDatasourceId": 0,
