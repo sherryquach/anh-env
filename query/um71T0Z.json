@@ -40,7 +40,8 @@
       "storeConfig": null,
       "storeDatasourceId": 0,
       "strId": "um71T0Z",
-      "triggerDatasetId": 0
+      "triggerDatasetId": 0,
+      "uploaded": true
     }
   ]
 }

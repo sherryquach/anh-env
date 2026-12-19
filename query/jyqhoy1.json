@@ -1,0 +1,47 @@
+{
+  "dataConfigs": [
+    {
+      "datasetIdentifier": "${ref:dataset:mWg84SJ}",
+      "queryIdentifier": "mWg84SJ",
+      "queryStrId": "jyqhoy1"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:WW6InnH}",
+      "description": null,
+      "direct": false,
+      "directPush": true,
+      "entityName": "ANHUPLOAD",
+      "identifier": "mWg84SJ",
+      "inUse": true,
+      "jsonConfig": {
+        "c9ExportDataset": "${ref:dataset:mWg84SJ}",
+        "c9ExportEntityName": "ANHUPLOAD",
+        "c9ExportIdentifier": "mWg84SJ",
+        "datasourceId": "${ref:datasource:WW6InnH}",
+        "direct": false,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "${ref:dataset:mWg84SJ}"
+        },
+        "entityName": "ANHUPLOAD",
+        "identifier": "mWg84SJ",
+        "overrideVals": {
+          "replaceAll": true
+        },
+        "queryStr": "select *",
+        "triggered": false
+      },
+      "op": 1,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "jyqhoy1",
+      "triggerDatasetId": 0,
+      "uploaded": true
+    }
+  ]
+}

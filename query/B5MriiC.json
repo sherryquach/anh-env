@@ -41,7 +41,8 @@
       "storeConfig": null,
       "storeDatasourceId": 0,
       "strId": "B5MriiC",
-      "triggerDatasetId": 0
+      "triggerDatasetId": 0,
+      "uploaded": false
     }
   ]
 }
